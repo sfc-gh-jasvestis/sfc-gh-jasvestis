@@ -1,12 +1,12 @@
 # ASEAN Partner Solution Library
 
-A reusable ASEAN Partner Solution Library: 96 localised industry builds across 6 markets (Singapore, Indonesia, Malaysia, the Philippines, Thailand and Vietnam), all built from one shared template on Snowflake with an optional AWS path. SI and GSI partner engineers can clone any build, stand up a working POC in an isolated Snowflake database and run the scripted customer demo on their own.
+A reusable ASEAN Partner Solution Library: 96 localised industry builds across 6 markets (Singapore, Indonesia, Malaysia, the Philippines, Thailand and Vietnam), all built from one shared template ([aws-sea-demo-template](https://github.com/sfc-gh-jasvestis/aws-sea-demo-template)) on Snowflake with an optional AWS path. SI and GSI partner engineers can clone any build, stand up a working POC in an isolated Snowflake database and run the scripted customer demo on their own.
 
 ## Start Here
 
 | Repo | Market · Industry | What it shows |
 |---|---|---|
-| [aws-singapore-retail-customer-360](https://github.com/sfc-gh-jasvestis/aws-singapore-retail-customer-360) | Singapore · Retail | **Flagship.** Loyalty cohort retention with churn-risk classification, a service-issue forecast, a Cortex Agent that cites SOPs and a Next.js app on SPCS; includes [AGENTS.md](https://github.com/sfc-gh-jasvestis/aws-singapore-retail-customer-360/blob/main/AGENTS.md) and CI |
+| [aws-singapore-retail-customer-360](https://github.com/sfc-gh-jasvestis/aws-singapore-retail-customer-360) | Singapore · Retail | **Flagship.** Loyalty cohort retention with churn-risk classification, a service-issue forecast, a Cortex Agent that cites SOPs and a Next.js app on SPCS |
 | [aws-indonesia-palm-oil-traceability](https://github.com/sfc-gh-jasvestis/aws-indonesia-palm-oil-traceability) | Indonesia · Palm oil | Mill-to-refinery chain of custody for 40 mills, with 7-day custody-break risk, alert email and AI action memo |
 | [aws-malaysia-semiconductor-yield](https://github.com/sfc-gh-jasvestis/aws-malaysia-semiconductor-yield) | Malaysia · Semiconductor | Yield monitoring for 24 process tools across 5 fab sites, with 7-day excursion risk and live tool alarms through AWS IoT Core |
 | [aws-philippines-bpo-contact-center](https://github.com/sfc-gh-jasvestis/aws-philippines-bpo-contact-center) | Philippines · BPO | Contact-centre workforce analytics for 48 queues in 6 cities, with 7-day service-level miss risk |
@@ -20,10 +20,11 @@ Every build follows the same template, so a partner engineer who has run one can
 - **Two build modes on one core**: *Snowflake only* (Dynamic Tables, Snowflake ML, Cortex Search, Cortex Agent, Cortex AI and a React/Next.js app on SPCS), or *AWS + Snowflake*, which adds Amazon Bedrock, Amazon Data Firehose or AWS IoT Core into Snowpipe, and QuickSight with Amazon Q.
 - **`demo/demo_script.md`**: personas, KPI values from the seeded data, a 6-minute demo flow and talking points.
 - **Automated tests**: offline, mocked tests in every repo for the safety guards and the AWS and QuickSight request shapes; no credentials needed.
+- **`AGENTS.md` and CI**: every build has an `AGENTS.md` with its layout, exact build, test and teardown commands, hard guardrails and a localisation checklist, plus a GitHub Actions workflow that runs the tests and a `demo_contract.json` check on every push.
 - **Live-database safety guards**: `snowflake/run_core.py` builds only into a new isolated database, refuses existing databases, account mismatches and large warehouses, and reconciles every KPI against a recomputation from raw data.
 - **Synthetic data only**: fictional companies and HASH-seeded aggregate data; real place names are used only as regions.
 
-AI-assisted coding workflows scaffolded and localised each market and industry from the template. The contract, the guards and the tests keep the 96 builds consistent. The flagship adds an [AGENTS.md](https://github.com/sfc-gh-jasvestis/aws-singapore-retail-customer-360/blob/main/AGENTS.md) with the rules a coding agent or partner engineer follows to localise the template, and CI that runs the tests and a contract check on every push.
+AI-assisted coding workflows scaffolded and localised each market and industry from the template. The contract, the guards, the tests and CI keep the 96 builds consistent. To start a new use case, click **Use this template** on [aws-sea-demo-template](https://github.com/sfc-gh-jasvestis/aws-sea-demo-template); its `scripts/new_use_case.py` renames the example namespace and runs the offline checks, and `AGENTS.md` lists what to localise.
 
 ## Full library
 
