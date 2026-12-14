@@ -6,7 +6,7 @@ A reusable ASEAN Partner Solution Library: 96 localised industry builds across 6
 
 | Repo | Market · Industry | What it shows |
 |---|---|---|
-| [aws-singapore-retail-customer-360](https://github.com/sfc-gh-jasvestis/aws-singapore-retail-customer-360) | Singapore · Retail | **Flagship.** Loyalty cohort retention with churn-risk classification, a service-issue forecast, a Cortex Agent that cites SOPs and a Next.js app on SPCS |
+| [aws-singapore-retail-customer-360](https://github.com/sfc-gh-jasvestis/aws-singapore-retail-customer-360) | Singapore · Retail | Loyalty cohort retention with churn-risk classification, a service-issue forecast, a Cortex Agent that cites SOPs and a Next.js app on SPCS |
 | [aws-indonesia-palm-oil-traceability](https://github.com/sfc-gh-jasvestis/aws-indonesia-palm-oil-traceability) | Indonesia · Palm oil | Mill-to-refinery chain of custody for 40 mills, with 7-day custody-break risk, alert email and AI action memo |
 | [aws-malaysia-semiconductor-yield](https://github.com/sfc-gh-jasvestis/aws-malaysia-semiconductor-yield) | Malaysia · Semiconductor | Yield monitoring for 24 process tools across 5 fab sites, with 7-day excursion risk and live tool alarms through AWS IoT Core |
 | [aws-philippines-bpo-contact-center](https://github.com/sfc-gh-jasvestis/aws-philippines-bpo-contact-center) | Philippines · BPO | Contact-centre workforce analytics for 48 queues in 6 cities, with 7-day service-level miss risk |
